@@ -1,0 +1,404 @@
+.page {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.18), 0 2px 8px rgba(0,0,0,0.10);
+  border-radius: 4px;
+  overflow: hidden;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ─── Sidebar ─── */
+.sidebar {
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 2.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--sidebar-accent);
+  color: #fff;
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.25rem;
+  flex-shrink: 0;
+}
+
+.sidebarName {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--sidebar-text);
+  line-height: 1.25;
+  margin-bottom: 0.35rem;
+}
+
+.sidebarTitle {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--sidebar-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.sidebarDivider {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 1.5rem 0;
+}
+
+.sidebarSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sidebarHeading {
+  font-size: 0.68rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--sidebar-muted);
+}
+
+.contactList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.contactList li {
+  font-size: 0.78rem;
+  color: var(--sidebar-text);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  line-height: 1.4;
+  opacity: 0.85;
+}
+
+.contactIcon {
+  color: var(--sidebar-accent);
+  font-size: 0.85rem;
+  margin-top: 0.05rem;
+  flex-shrink: 0;
+}
+
+.langList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.langItem {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--sidebar-text);
+  opacity: 0.85;
+}
+
+.langLevel {
+  color: var(--sidebar-accent);
+  font-size: 0.72rem;
+  opacity: 0.9;
+}
+
+.certList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.certItem {
+  font-size: 0.75rem;
+  color: var(--sidebar-text);
+  opacity: 0.75;
+  line-height: 1.45;
+  padding-left: 0.75rem;
+  position: relative;
+}
+
+.certItem::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--sidebar-accent);
+  font-size: 0.65rem;
+  top: 0.1rem;
+}
+
+/* ─── Main Content ─── */
+.main {
+  background: #faf8f4;
+  padding: 2.75rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.header {
+  border-left: 3px solid var(--accent);
+  padding-left: 1.25rem;
+}
+
+.tagline {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--ink);
+  line-height: 1.35;
+  margin-bottom: 0.75rem;
+}
+
+.summary {
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+  line-height: 1.75;
+}
+
+/* ─── Sections ─── */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sectionTitleText {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--ink);
+  position: relative;
+  padding-bottom: 0.25rem;
+}
+
+.sectionTitleText::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 1px;
+}
+
+/* ─── Timeline / Jobs ─── */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.job {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px dashed var(--divider);
+}
+
+.job:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.jobHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.jobRole {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.jobCompany {
+  font-size: 0.82rem;
+  color: var(--accent);
+  font-weight: 500;
+  margin-top: 0.2rem;
+}
+
+.jobLocation {
+  color: var(--ink-faint);
+  font-weight: 400;
+}
+
+.jobPeriod {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  background: var(--accent-light);
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.achievements {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-left: 0.1rem;
+}
+
+.achievement {
+  font-size: 0.825rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.achievement::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-size: 0.75rem;
+  top: 0.1rem;
+}
+
+/* ─── Education ─── */
+.eduList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.eduItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--divider);
+  border-radius: 6px;
+  border-left: 3px solid var(--accent);
+}
+
+.eduDegree {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.eduSchool {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+.eduNote {
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-style: italic;
+  margin-top: 0.2rem;
+}
+
+.eduPeriod {
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+
+/* ─── Skills ─── */
+.skillsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem 2rem;
+}
+
+.skillGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skillCategory {
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
+
+.skillTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.tag {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  background: #fff;
+  border: 1px solid var(--divider);
+  border-radius: 100px;
+  color: var(--ink-muted);
+  font-weight: 400;
+  transition: all 0.15s ease;
+}
+
+.tag:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-light);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 700px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+  .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+  .jobHeader {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+}
+
+@media print {
+  .page {
+    box-shadow: none;
+    border-radius: 0;
+  }
+  body {
+    padding: 0;
+    background: white;
+  }
+  .tag:hover {
+    border-color: var(--divider);
+    color: var(--ink-muted);
+    background: #fff;
+  }
+}
